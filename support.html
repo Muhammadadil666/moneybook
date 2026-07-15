@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoneyBook — Support</title>
+  <style>
+    :root {
+      --bg: #F3F2EF; --card: #FFFFFF; --ink: #1A1A1A; --muted: #6B6E70;
+      --line: #E8E8E4; --accent: #1F9D57;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 32px 20px 80px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { margin-bottom: 24px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-weight: 700; font-size: 15px; color: var(--accent);
+      letter-spacing: .2px; margin-bottom: 14px;
+    }
+    .dot { width: 12px; height: 12px; border-radius: 50%;
+      background: linear-gradient(160deg, #78D878, #1F9D57); }
+    h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.5px; }
+    .sub { color: var(--muted); font-size: 16px; margin: 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 18px; padding: 8px 24px; margin: 18px 0;
+    }
+    .q { font-weight: 700; font-size: 17px; margin: 18px 0 4px; }
+    .a { margin: 0 0 18px; color: var(--ink); }
+    a { color: var(--accent); }
+    .contact {
+      background: #EAF7EF; border: 1px solid #CDEBD9; border-radius: 18px;
+      padding: 22px 24px; margin: 24px 0; text-align: center;
+    }
+    .contact h2 { margin: 0 0 6px; font-size: 20px; color: var(--accent); }
+    .fill { background: #FFF4D6; border-radius: 6px; padding: 1px 6px; font-weight: 600; }
+    footer { margin-top: 40px; color: var(--muted); font-size: 14px; text-align: center; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0E0F10; --card:#1B1C1D; --ink:#F5F6F6; --muted:#9AA0A2; --line:#2C2E2F; --accent:#4ADE80; }
+      .contact { background:#10241B; border-color:#1E3A2A; }
+      .fill { background:#3B2C10; color:#FBBF24; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge"><span class="dot"></span> MoneyBook</div>
+      <h1>Support</h1>
+      <p class="sub">A private, offline expense tracker. Here are answers to common questions.</p>
+    </header>
+
+    <div class="card">
+      <p class="q">Is my data private?</p>
+      <p class="a">Yes. Everything you enter stays on your device. MoneyBook has no account, no sign-up,
+        and never sends your data to any server. There's no tracking, analytics, or ads.</p>
+
+      <p class="q">Do I need an account or internet connection?</p>
+      <p class="a">No. MoneyBook works fully offline and requires no account.</p>
+
+      <p class="q">What is Smart entry?</p>
+      <p class="a">Smart entry lets you paste a bank SMS and have the amount, date, category, and
+        merchant filled in for you automatically. It uses Apple's on-device intelligence, so the
+        text is processed entirely on your iPhone — nothing is uploaded.</p>
+
+      <p class="q">Why does Smart entry say "Coming soon" on my phone?</p>
+      <p class="a">Smart entry needs a device that supports Apple Intelligence (iPhone 15 Pro or newer,
+        on the latest iOS). On other devices it appears as "Coming soon," and you can add transactions
+        with Manual entry. Receipt-image reading is also coming soon.</p>
+
+      <p class="q">How do I add or edit accounts and categories?</p>
+      <p class="a">Add accounts from the Accounts tab (the + button). Manage categories under
+        More → Categories.</p>
+
+      <p class="q">How do I export my data?</p>
+      <p class="a">Go to More → Export data (CSV). You choose where the file is saved or shared —
+        MoneyBook doesn't keep a copy.</p>
+
+      <p class="q">Is my data backed up?</p>
+      <p class="a">MoneyBook stores data locally. If you use Apple's device or iCloud backup, your app
+        data is included in your own Apple backup, which only you control.</p>
+
+      <p class="q">How do I change the currency?</p>
+      <p class="a">Go to More → Currency and pick your currency.</p>
+    </div>
+
+    <div class="contact">
+      <h2>Still need help?</h2>
+      <p>Email us at
+        <a href="mailto:support@kanect.info">support@kanect.info</a>
+        and we'll get back to you.</p>
+    </div>
+
+    <footer>© 2026 MoneyBook. All rights reserved. · <a href="privacy.html">Privacy Policy</a></footer>
+  </div>
+</body>
+</html>
